@@ -1,7 +1,8 @@
 {
   "bootstrapped": true,
   "completed_events": {
-    "9475cf945d546970": "2026-11-27"
+    "9475cf945d546970": "2026-11-27",
+    "a431f77c773a7912": "2026-12-05"
   },
   "schema_version": 2,
   "seen_events": {
@@ -49,17 +50,6 @@
         "price": "2800 грн",
         "title": "Бульбашки і вечірка у Львові",
         "url": "https://badboy.ua/product/%d0%b1%d1%83%d0%bb%d1%8c%d0%b1%d0%b0%d1%88%d0%ba%d0%b8-%d1%96-%d0%b2%d0%b5%d1%87%d1%96%d1%80%d0%ba%d0%b0-%d1%83-%d0%bb%d1%8c%d0%b2%d0%be%d0%b2%d1%96/"
-      },
-      "a431f77c773a7912": {
-        "city": "lviv",
-        "city_name": "Львів",
-        "date_text": "5.12, Сб, 15:00",
-        "event_date": "2026-12-05",
-        "event_type": "Дегустація",
-        "id": "a431f77c773a7912",
-        "price": "999 грн",
-        "title": "Ігристе божевілля! Львів",
-        "url": "https://badboy.ua/product/%d1%96%d0%b3%d1%80%d0%b8%d1%81%d1%82%d0%b5-%d0%b1%d0%be%d0%b6%d0%b5%d0%b2%d1%96%d0%bb%d0%bb%d1%8f-%d0%bb%d1%8c%d0%b2%d1%96%d0%b2/"
       },
       "bafed78da14f2ba1": {
         "city": "lviv",
