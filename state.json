@@ -2,7 +2,8 @@
   "bootstrapped": true,
   "completed_events": {
     "6c78050321189cdf": "2026-12-12",
-    "a431f77c773a7912": "2026-12-05"
+    "a431f77c773a7912": "2026-12-05",
+    "e402c664695cdcd9": "2026-12-17"
   },
   "schema_version": 2,
   "seen_events": {
@@ -28,17 +29,6 @@
         "price": "1500 грн",
         "title": "Солодкі ігристі замість цукерок",
         "url": "https://badboy.ua/product/%d1%81%d0%be%d0%bb%d0%be%d0%b4%d0%ba%d1%96-%d1%96%d0%b3%d1%80%d0%b8%d1%81%d1%82%d1%96-%d0%b7%d0%b0%d0%bc%d1%96%d1%81%d1%82%d1%8c-%d1%86%d1%83%d0%ba%d0%b5%d1%80%d0%be%d0%ba/"
-      },
-      "e402c664695cdcd9": {
-        "city": "lviv",
-        "city_name": "Львів",
-        "date_text": "17.12, Чт, 19:00",
-        "event_date": "2026-12-17",
-        "event_type": "Дегустація",
-        "id": "e402c664695cdcd9",
-        "price": "4000 грн",
-        "title": "Bunnahabhain: від 12 до 21",
-        "url": "https://badboy.ua/product/bunnahabhain-%d0%b2%d1%96%d0%b4-12-%d0%b4%d0%be-21/"
       },
       "ec508b234b83dd09": {
         "city": "lviv",
